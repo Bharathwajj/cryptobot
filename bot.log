@@ -1,0 +1,6 @@
+2025-07-28 12:36:03,640 - INFO - Client initialized for Binance Futures Testnet.
+2025-07-28 12:47:35,518 - ERROR - Market order failed: APIError(code=None): None
+2025-07-28 12:48:13,889 - INFO - Client initialized for Binance Futures Testnet.
+2025-07-28 12:49:03,398 - ERROR - Market order failed: APIError(code=None): None
+2025-07-28 12:50:13,413 - INFO - Client initialized for Binance Futures Testnet.
+2025-07-28 12:51:00,023 - ERROR - Limit order failed: APIError(code=None): None

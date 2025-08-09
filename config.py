@@ -1,0 +1,4 @@
+API_KEY = "TESTNET_API_KEY_123ABC456"
+API_SECRET = "TESTNET_API_SECRET_DEF789XYZ"
+BASE_URL = "https://testnet.binancefuture.com"
+
